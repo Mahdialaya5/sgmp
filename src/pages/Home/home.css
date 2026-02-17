@@ -1,0 +1,17 @@
+.m1{
+    width: 99%;
+    text-align: center;
+}
+.f1 p {
+    width: 60%;
+}
+.f1{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+    .f1 p {
+        width: 85%;
+    }
+  }
